@@ -1,0 +1,39 @@
+
+.parent-wrapper {
+  display : block;
+  margin : 0 auto;
+}
+
+
+h1 {
+  font-size : 35px;
+}
+
+.input-bar {
+  width : 500px;
+  height : 22px;
+}
+
+.data-container {
+  width : 507px;
+  border : 1px solid gray;
+  display : flex;
+  flex-direction : column;
+  text-align : left;
+
+  max-height : 500px;
+  overflow-y : scroll;
+
+  /* padding : 20px; */
+
+}
+
+.data {
+  padding : 3px 8px;
+}
+
+.data:hover {
+  background-color : #766b6b;
+  color : white;
+  cursor : pointer;
+}
