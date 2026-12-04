@@ -1,0 +1,67 @@
+.parent-container {
+  display :flex;
+  flex-direction : column;
+  justify-content : center;
+  align-items : center;
+}
+
+.container {
+  display : flex;
+  flex-direction : column;
+  align-items : left;
+  width : 380px;
+}
+
+h1 {
+  font-size : 30px;
+}
+
+.input-container {
+  display:flex;
+  justify-content : center;
+  gap : 6px;
+}
+
+.input-box {
+  width : 280px;
+  height : 25px;
+}
+
+.btn {
+  width : 80px;
+}
+
+.dlt-btn {
+  width : 60px;
+  padding : 2px;
+  font-size : 12px;
+  /* font-weight : semibold; */
+}
+
+.todo-box {
+  display : flex;
+  margin : 8px 0px;
+  gap : 15px;
+}
+
+.todo-list-container {
+  display : flex;
+  justify-content : left;
+}
+
+.todo-list {
+}
+
+ul {
+  list-style-type: none;
+              
+}
+
+.todo-container {
+  display : flex;
+  align-items : bottom; 
+  gap:5px;
+}
+
+.todo {
+}
